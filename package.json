@@ -1,0 +1,19 @@
+{
+  "name": "watchtogether",
+  "version": "0.1.0",
+  "description": "Совместный просмотр видео в комнатах: синхрон, чат, голос, камера, демонстрация экрана",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5",
+    "nanoid": "^3.3.7"
+  }
+}

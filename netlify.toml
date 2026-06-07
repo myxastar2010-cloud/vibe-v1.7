@@ -1,0 +1,12 @@
+# Конфигурация Netlify — публикуется ТОЛЬКО фронтенд (папка public).
+# Бэкенд (server.js) на Netlify не запускается — он живёт на Render/VPS.
+
+[build]
+  publish = "public"
+  command = ""
+
+# SPA: любой путь отдаёт index.html (поддержка ссылок-приглашений ?room=КОД)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
